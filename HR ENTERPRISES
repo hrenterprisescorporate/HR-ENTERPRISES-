@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Enterprises</title>
+    <style>
+        body {font-family: Arial, sans-serif; margin:0; padding:0; line-height:1.6;}
+        header {background:#0b5ed7; color:white; padding:20px; text-align:center;}
+        nav {background:#083c8c; padding:10px; text-align:center;}
+        nav a {color:white; margin:0 15px; text-decoration:none; font-weight:bold;}
+        section {padding:40px 20px;}
+        .container {max-width:1100px; margin:auto;}
+        .btn {background:#0b5ed7; color:white; padding:12px 20px; text-decoration:none; border:none; border-radius:6px; cursor:pointer;}
+        .services, .gallery {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px;}
+        .card {background:#f4f4f4; padding:20px; border-radius:8px;}
+        .gallery img {width:100%; border-radius:8px;}
+        footer {background:#111; color:white; text-align:center; padding:15px;}
+        input, textarea {width:100%; padding:10px; margin-bottom:10px;}
+    </style>
+</head>
+<body><header>
+    <h1>HR ENTERPRISES</h1>
+    <p>Construction | Manufacturing | Services | Trading | Import & Export</p>
+</header><nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav><section id="about">
+    <div class="container">
+        <h2>About Us</h2>
+        <p>HR Enterprises, established in 2024, is a multi-sector company engaged in Construction, Manufacturing, Trading, Services and Import-Export. We are committed to quality, transparency and timely project execution.</p>
+        <p><strong>Owner:</strong> Harsh Priyadarshan</p>
+        <p><strong>GST:</strong> 10CBZPP1956L1Z0 | <strong>IEC:</strong> CBZPP1956L</p>
+    </div>
+</section><section id="services" style="background:#f9f9f9;">
+    <div class="container">
+        <h2>Our Services</h2>
+        <div class="services">
+            <div class="card">Turnkey Construction Projects</div>
+            <div class="card">Manufacturing & Fabrication</div>
+            <div class="card">Trading & Supply Chain</div>
+            <div class="card">Import & Export Operations</div>
+        </div>
+    </div>
+</section><section id="gallery">
+    <div class="container">
+        <h2>Project Gallery</h2>
+        <div class="gallery">
+            <img src="https://source.unsplash.com/600x400/?construction" alt="Construction">
+            <img src="https://source.unsplash.com/600x400/?factory" alt="Factory">
+            <img src="https://source.unsplash.com/600x400/?cargo,shipping" alt="Import Export">
+        </div>
+    </div>
+</section><section style="background:#f9f9f9; text-align:center;">
+    <div class="container">
+        <h2>Download Company Profile</h2>
+        <a href="HR_Enterprises_Premium_Corporate_Profile_Tender.pdf" class="btn" download>Download Profile PDF</a>
+    </div>
+</section><section id="contact">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <p><strong>Mobile:</strong> +91 9060000968</p>
+        <p><strong>Email:</strong> hrenterprisescorporate@gmail.com</p>
+        <p><strong>Address:</strong> Rajlaxmi Vikash Enclave, Sarvodaya Nagar Road No 1, G1 Ground Floor Near Rajlaxmi Farm House, East Gola Road, Patna, Bihar - 800012</p><h3>Send Inquiry</h3>
+    <form action="https://formsubmit.co/hrenterprisescorporate@gmail.com" method="POST">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_subject" value="New Inquiry from HR Enterprises Website">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="tel" name="mobile" placeholder="Your Mobile" required>
+        <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Submit Inquiry</button>
+    </form>
+</div>
+
+</section><footer>
+    © 2026 HR ENTERPRISES. All Rights Reserved.
+</footer></body>
+</html>
